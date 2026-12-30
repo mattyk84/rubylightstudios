@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="RubyLight Studios">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#FBF7F4" stroke="#E6D8D1" stroke-width="2"/>
+  <g transform="translate(8, 8) scale(1.2)">
+    <polygon points="11,6 29,6 37,15 20,36 3,15" fill="#700F20" stroke="#700F20" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="11,6 29,6 25.5,11 14.5,11" fill="#DF4B61"/>
+    <polygon points="11,6 14.5,11 12,15 3,15" fill="#BA233B"/>
+    <polygon points="29,6 37,15 28,15 25.5,11" fill="#8C162A"/>
+    <polygon points="14.5,11 25.5,11 12,15" fill="#E86B7E"/>
+    <polygon points="25.5,11 28,15 12,15" fill="#C2273F"/>
+    <polygon points="3,15 12,15 20,36" fill="#93172C"/>
+    <polygon points="12,15 28,15 20,36" fill="#AC1E35"/>
+    <polygon points="28,15 37,15 20,36" fill="#700F20"/>
+    <line x1="14.5" y1="11" x2="25.5" y2="11" stroke="#FAD0D6" stroke-width="0.6" stroke-opacity="0.65" stroke-linecap="round"/>
+  </g>
+</svg>
